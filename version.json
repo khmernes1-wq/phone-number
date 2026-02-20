@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.0",
   "release_date": "2026-02-20",
   "download_url": "https://github.com/username/phone-number-game/releases/download/v1.0.1/PhoneNumberGame.exe",
   "changelog": [
@@ -8,3 +8,4 @@
     "Bug fixes and performance improvements"
   ]
 }
+
